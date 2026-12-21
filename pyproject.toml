@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llms-txt-gen"
+version = "0.1.0"
+description = "One-Command llms.txt & AEO (AI Search Optimization) Generator, Validator & stdio MCP Server"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[project.scripts]
+llms-txt-gen = "llms_txt_gen:main"
+
+[tool.setuptools]
+py-modules = ["llms_txt_gen"]

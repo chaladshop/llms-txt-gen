@@ -1,0 +1,9 @@
+{
+  "name": "llms-txt-gen",
+  "version": "0.1.0",
+  "description": "One-Command llms.txt & AEO (AI Search Optimization) Generator, Validator & stdio MCP Server",
+  "license": "MIT",
+  "skills": [
+    "./skills/llms-txt-gen"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "llms-txt-gen",
+  "version": "0.1.0",
+  "description": "One-Command llms.txt & AEO (AI Search Optimization) Generator, Validator & stdio MCP Server",
+  "license": "MIT",
+  "skills": [
+    "./skills/llms-txt-gen"
+  ],
+  "mcpServers": {
+    "llms-txt-gen": {
+      "command": "python3",
+      "args": [
+        "llms_txt_gen.py",
+        "mcp"
+      ]
+    }
+  }
+}
