@@ -1,5 +1,15 @@
 # llms-txt-gen
 
+
+## 30-Second Live Demo
+
+[![llms-txt-gen 30s Demo](https://www.chaladshop.store/demos/media/demo-storefront-hero.gif)](https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4)
+
+- **Watch HD MP4 (1280x720):** https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4
+- **Live Endpoint / Catalog:** https://www.chaladshop.store/mcp/llms-txt
+- **Optional Pro Pack ($39 Bundle, use `LAUNCH20` for 20% off):** https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02
+- **US Sales & Technical Concierge (SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 **One-Command llms.txt & AEO (AI Search Optimization) Generator, Validator & stdio MCP Server**
 
 Make your docs and SaaS discoverable by ChatGPT, Perplexity, and Claude Search. Generate spec-compliant llms.txt from local Markdown/HTML docs, validate syntax, and compute a live 0-100 AEO readiness score.
